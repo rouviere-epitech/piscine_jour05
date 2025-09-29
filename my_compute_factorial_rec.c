@@ -20,4 +20,3 @@ int my_compute_factorial_rec(int nb)
         return res * my_compute_factorial_rec(nb - 1);
     }
 }
-
